@@ -1,47 +1,53 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
+  <head>
     <title>Event Registration Form</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <div class="container">
-        <h2>Event Registration Form</h2>
+      <h2>Event Registration Form</h2>
 
-        <form id="registrationForm">
+      <form id="registrationForm">
+        <label>Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
 
-            <label>Full Name:</label>
-            <input type="text" id="name"
-                   placeholder="Enter your name" required>
+        <label>Email:</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
 
-            <label>Email:</label>
-            <input type="email" id="email"
-                   placeholder="Enter your email" required>
+        <label>Phone Number:</label>
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Enter phone number"
+          pattern="[0-9]{10}"
+          required
+        />
 
-            <label>Phone Number:</label>
-            <input type="tel" id="phone"
-                   placeholder="Enter phone number"
-                   pattern="[0-9]{10}" required>
+        <label for="eventDate">Event Date:</label>
 
-            <label>Select Event:</label>
-            <select id="event" required>
-                <option value="">Choose an event</option>
-                <option value="Tech Fest">Tech Fest</option>
-                <option value="Hackathon">Hackathon</option>
-                <option value="Workshop">Workshop</option>
-            </select>
+        <input type="date" id="eventDate" name="eventDate" required />
 
-            <button type="submit">Register</button>
+        <label>Select Event:</label>
+        <select id="event" required>
+          <option value="">Choose an event</option>
+          <option value="Tech Fest">Tech Fest</option>
+          <option value="Hackathon">Hackathon</option>
+          <option value="Workshop">Workshop</option>
+        </select>
 
-        </form>
+        <button type="submit">Register</button>
+      </form>
 
-        <p>Learning version control using Git.</p>
-        <p id="message"></p>
+      <p>Learning version control using Git.</p>
+      <p id="message"></p>
     </div>
 
     <script src="script.js"></script>
-
-</body>
+  </body>
 </html>
