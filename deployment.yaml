@@ -1,0 +1,26 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: event-registration
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: event-registration
+
+  template:
+    metadata:
+      labels:
+        app: event-registration
+
+    spec:
+      containers:
+        - name: event-container
+          image: event-registration:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
