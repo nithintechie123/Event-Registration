@@ -6,7 +6,7 @@ metadata:
   name: event-registration
 
 spec:
-  replicas: 2
+  replicas: 4
 
   selector:
     matchLabels:
@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: event-container
-          image: event-registration:v1
+          image: event-registration:v2
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
